@@ -4,6 +4,17 @@ Aplicação **console em C#** para registrar, consultar e analisar atividades re
 
 ---
 
+## **Integrantes**
+
+* **Gilson Dias Ramos Junior - RM552345**
+* **Gustavo Bezerra Assumção - RM553076**
+* **Jeferson Gabriel de Mendonça - RM553149**
+* **Larissa Estella Gonçalves dos Santos - RM552695**
+
+Vídeo explicativo: https://youtu.be/nH5HMVazWIs
+
+---
+
 ## **Funcionalidades Principais**
 
 ### Adicionar Registro
