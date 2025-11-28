@@ -1,0 +1,14 @@
+# Ignorar diretórios do Visual Studio
+.vs/
+bin/
+obj/
+
+# Arquivos temporários
+*.user
+*.suo
+*.cache
+
+# Configurações locais
+*.db
+*.log
+*.vsidx
