@@ -2,7 +2,9 @@
 
 namespace HealthTracker
 {
-    // classe que representa um único registro
+    /// <summary>
+    /// representa um único registro de atividade, contendo tipo, data e valor.
+    /// </summary>
     class Registro
     {
         public string Tipo { get; set; }
@@ -53,7 +55,9 @@ namespace HealthTracker
         }
 
         // menus
-
+        /// <summary>
+        /// Exibe o menu principal com todas as opções disponíveis
+        /// </summary>
         static void MostrarMenuPrincipal()
         {
             Console.WriteLine("SISTEMA NEW CARE\n");
@@ -63,6 +67,9 @@ namespace HealthTracker
             Console.WriteLine("4 - Sair");
         }
 
+        /// <summary>
+        /// Exibe o menu com os tipos de atividade disponíveis para registro
+        /// </summary>
         static void MostrarMenuAtividades()
         {
             Console.WriteLine("TIPOS DE ATIVIDADES\n");
@@ -74,6 +81,11 @@ namespace HealthTracker
 
         // funções auxiliares para entrada e validação de dados
 
+        /// <summary>
+        /// Lê e valida a entrada de um número inteiro informado pelo usuário
+        /// </summary>
+        /// <param name="mensagem">Mensagem exibida solicitando a entrada</param>
+        /// <returns>um valor inteiro válido</returns>
         static int LerInteiro(string mensagem)
         {
             int numero;
@@ -86,6 +98,11 @@ namespace HealthTracker
             return numero;
         }
 
+        /// <summary>
+        /// Lê e valida a entrada de um número real positivo informado pelo usuário
+        /// </summary>
+        /// <param name="mensagem">Mensagem exibida solicitando o valor</param>
+        /// <returns>Um número real positivo válido</returns>
         static double LerDoublePositivo(string mensagem)
         {
             double numero;
@@ -98,6 +115,11 @@ namespace HealthTracker
             return numero;
         }
 
+        /// <summary>
+        /// Lê e valida uma data informada pelo usuário
+        /// </summary>
+        /// <param name="mensagem">Mensagem exibida solicitando a data</param>
+        /// <returns>Uma data válida</returns>
         static DateTime LerData(string mensagem)
         {
             DateTime data;
@@ -116,8 +138,10 @@ namespace HealthTracker
             Console.ReadLine();
         }
 
-        // função para adicionar um novo registro
-
+        /// <summary>
+        /// permite ao usuário adicionar um novo registro ao sistema
+        /// solicita tipo, data e valor, validando as entradas
+        /// </summary>
         static void AdicionarRegistro()
         {
             Console.Clear();
@@ -175,8 +199,9 @@ namespace HealthTracker
             }
         }
 
-        // função para listar todos os registros
-
+        /// <summary>
+        /// lista todos os registros cadastrados no sistema, exibindo tipo, data e valor
+        /// </summary>
         static void ListarRegistros()
         {
             Console.Clear();
@@ -205,8 +230,9 @@ namespace HealthTracker
             Pausar();
         }
 
-        // função para exibir estatísticas gerais e por tipo de atividade
-
+        /// <summary>
+        /// exibe estatísticas gerais e por tipo de atividade
+        /// </summary>
         static void ExibirEstatisticas()
         {
             Console.Clear();
